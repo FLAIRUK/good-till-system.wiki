@@ -65,4 +65,4 @@ Things the old version didn't have, each with its page:
 | `forOutlet()` and `GOOD_TILL_OUTLET_ID` | [[Outlets]] |
 | `GoodTillException` for HTTP errors and `{"status": false}`, safe retries for reads | [[Errors and retries]] |
 
-The full list is in the [changelog](https://github.com/FLAIRUK/good-till-system/blob/master/CHANGELOG.md).
+The full list is in the [changelog](https://github.com/FLAIRUK/good-till-system/blob/main/CHANGELOG.md).

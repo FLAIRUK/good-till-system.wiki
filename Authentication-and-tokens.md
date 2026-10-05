@@ -6,7 +6,7 @@ You never log in yourself. Every request asks the `TokenManager` for a token, an
 
 ## 🔑 How a token is obtained
 
-On each request, [`TokenManager::token()`](https://github.com/FLAIRUK/good-till-system/blob/master/src/TokenManager.php) does one of three things:
+On each request, [`TokenManager::token()`](https://github.com/FLAIRUK/good-till-system/blob/main/src/TokenManager.php) does one of three things:
 
 | Cached token | What happens |
 | --- | --- |

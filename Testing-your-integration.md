@@ -19,7 +19,7 @@ Fake the login as well as the endpoint you're testing: the first request logs in
 
 ## 🧪 A test the way the package does it
 
-The package's own tests ([`tests/`](https://github.com/FLAIRUK/good-till-system/blob/master/tests)) set up credentials, an array cache and a single attempt with no retry delay, block any request that isn't faked, and fake the login on every test. You can do the same in your app:
+The package's own tests ([`tests/`](https://github.com/FLAIRUK/good-till-system/blob/main/tests)) set up credentials, an array cache and a single attempt with no retry delay, block any request that isn't faked, and fake the login on every test. You can do the same in your app:
 
 ```php
 namespace Tests\Feature;

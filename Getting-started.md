@@ -105,7 +105,7 @@ php artisan goodtill:status
 
 ## ⚙️ Configuration
 
-Two keys in [`config/goodtill.php`](https://github.com/FLAIRUK/good-till-system/blob/master/config/goodtill.php) have no environment variable:
+Two keys in [`config/goodtill.php`](https://github.com/FLAIRUK/good-till-system/blob/main/config/goodtill.php) have no environment variable:
 
 | Key | Default | Meaning |
 | --- | --- | --- |

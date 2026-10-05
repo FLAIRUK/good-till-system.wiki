@@ -1,4 +1,4 @@
-<p align="center"><a href="Home"><img src="https://raw.githubusercontent.com/FLAIRUK/good-till-system/master/art/logo-light.svg" alt="Goodtill for Laravel" width="200"></a></p>
+<p align="center"><a href="Home"><img src="https://raw.githubusercontent.com/FLAIRUK/good-till-system/main/art/logo-light.svg" alt="Goodtill for Laravel" width="200"></a></p>
 
 **Guide**
 

@@ -39,7 +39,7 @@ Each resource is reached through a method on the client, for example `GoodTill::
 | `vatRates()` | `VatRates` | `ajax` | all, create, update, activate, deactivate |
 | `vouchers()` | `Vouchers` | `vouchers` | create |
 
-All classes are in `FLAIRUK\GoodTillSystem\Resources`, in [`src/Resources`](https://github.com/FLAIRUK/good-till-system/blob/master/src/Resources).
+All classes are in `FLAIRUK\GoodTillSystem\Resources`, in [`src/Resources`](https://github.com/FLAIRUK/good-till-system/blob/main/src/Resources).
 
 <br>
 
